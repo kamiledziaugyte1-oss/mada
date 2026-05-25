@@ -1,0 +1,251 @@
+<html>
+<html lang="lt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mados Pasaulis: Stilius ir Istorija</title>
+<style>
+/* PAGRINDINIS STILIUS */
+body {
+font-family: 'Georgia', serif;
+background-color: #fcfcfc;
+color: #333;
+margin: 0;
+padding: 0;
+line-height: 1.8;
+}
+
+.konteineris {
+max-width: 900px;
+margin: 40px auto;
+padding: 50px;
+background-color: white;
+box-shadow: 0 4px 30px rgba(0,0,0,0.05);
+border-radius: 5px;
+}
+
+/* NAVIGACIJA (MYGTUKAI) */
+.nav-meniu {
+display: flex;
+justify-content: center;
+gap: 15px;
+margin-bottom: 40px;
+padding-bottom: 20px;
+border-bottom: 1px solid #eee;
+}
+
+.nav-button {
+padding: 12px 24px;
+border: 2px solid #b5838d;
+background: none;
+color: #b5838d;
+font-weight: bold;
+cursor: pointer;
+text-transform: uppercase;
+letter-spacing: 1px;
+transition: 0.3s;
+border-radius: 30px;
+}
+
+.nav-button.active {
+background-color: #b5838d;
+color: white;
+}
+
+.nav-button:hover {
+background-color: #fdf2f2;
+}
+
+/* TURINIO VALDYMAS */
+.puslapis {
+display: none;
+animation: fadein 0.5s;
+}
+
+.puslapis.active {
+display: block;
+}
+
+@keyframes fadein {
+from { opacity: 0; }
+to { opacity: 1; }
+}
+
+/* DIZAINO ELEMENTAI */
+h1 {
+font-family: 'Palatino', serif;
+color: #b5838d;
+text-align: center;
+text-transform: uppercase;
+letter-spacing: 5px;
+font-size: 2.5em;
+}
+
+h2 {
+color: #e29578;
+border-left: 6px solid #b5838d;
+padding-left: 15px;
+margin-top: 40px;
+}
+
+.sekcija-box {
+background-color: #f9f4f5;
+padding: 25px;
+margin-bottom: 25px;
+border-radius: 10px;
+}
+
+.faktas {
+background-color: #fff5f5;
+border: 1px dashed #b5838d;
+padding: 20px;
+margin: 30px 0;
+font-style: italic;
+}
+
+img {
+display: block;
+margin: 30px auto;
+max-width: 100%;
+border-radius: 10px;
+box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+}
+
+.footer {
+text-align: center;
+margin-top: 50px;
+border-top: 1px solid #eee;
+padding-top: 20px;
+font-size: 0.9em;
+color: #999;
+}
+
+/* SPALVŲ RATAS (STILIAUS GIDE) */
+.spalvu-ratas {
+display: flex;
+justify-content: space-around;
+margin: 20px 0;
+text-align: center;
+}
+
+.spalva {
+width: 60px;
+height: 60px;
+border-radius: 50%;
+margin: 0 auto 10px;
+border: 1px solid #ddd;
+}
+</style>
+</head>
+<body>
+
+<div class="konteineris">
+
+<div class="nav-meniu">
+<button class="nav-button active" onclick="keistiPuslapi(event, 'pradzia')">Mados Istorija</button>
+<button class="nav-button" onclick="keistiPuslapi(event, 'stilius')">Stiliaus Gidas</button>
+</div>
+
+<div id="pradzia" class="puslapis active">
+<h1>Mados Pasaulis</h1>
+<p style="text-align: center; font-style: italic; color: #666;">
+„Mada nėra tik drabužiai – tai būdas pasakyti, kas tu esi, neištariant nė žodžio.“
+</p>
+
+<section>
+<h2>Kas yra mada?</h2>
+<p>Tai socialinis reiškinys, atspindintis mūsų vertybes ir istoriją. Kiekvienas ryto pasirinkimas – ką apsirengti – yra tavo nebyli žinutė pasauliui apie tai, kaip jautiesi šiandien.</p>
+</section>
+
+<img src="mada.jpg" alt="Mados iliustracija">
+
+<section>
+<h2>Mados Gigantai</h2>
+<div class="sekcija-box">
+<h3>Coco Chanel</h3>
+<p>Ji išlaisvino moteris iš korsetų ir įrodė, kad paprastumas yra aukščiausia elegancijos forma. Jos „maža juoda suknelė“ yra amžina klasika.</p>
+</div>
+<div class="sekcija-box">
+<h3>Christian Dior</h3>
+<p>Po karo jis sugrąžino moteriškumą su „New Look“ stiliumi – pabrėžtu liemeniu ir plačiais sijonais.</p>
+</div>
+</section>
+
+<div class="faktas">
+💡 <strong>Ar žinojai?</strong> Mada sukasi 20 metų ciklu. Tai, ką šiandien matome kaip „Y2K“ tendencijas, yra tiesioginis tėvų jaunystės stiliaus sugrįžimas!
+</div>
+</div>
+
+<div id="stilius" class="puslapis">
+<h1>Stiliaus Gidas</h1>
+
+<section>
+<h2>Kapsulinė Spinta</h2>
+<p>Tai šiuolaikiškas būdas turėti mažiau daiktų, bet sukurti daugiau derinių. Svarbiausi elementai:</p>
+<div class="sekcija-box">
+<ul style="list-style-type: '✧ '; padding-left: 20px;">
+<li><strong>Balti marškinėliai:</strong> Tinka prie visko.</li>
+<li><strong>Klasikiniai džinsai:</strong> Pagrindinis laisvalaikio elementas.</li>
+<li><strong>Oversized švarkas:</strong> Suteikia struktūros bet kokiam įvaizdžiui.</li>
+<li><strong>Balti sportbačiai:</strong> Komfortas ir stilius viename.</li>
+</ul>
+</div>
+</section>
+
+<section>
+<h2>Spalvų Galia</h2>
+<p>Spalvos veikia mūsų pasitikėjimą savimi:</p>
+<div class="spalvu-ratas">
+<div>
+<div class="spalva" style="background-color: #ff4d4d;"></div>
+<p><strong>Raudona</strong><br>Galia</p>
+</div>
+<div>
+<div class="spalva" style="background-color: #4da6ff;"></div>
+<p><strong>Mėlyna</strong><br>Ramybė</p>
+</div>
+<div>
+<div class="spalva" style="background-color: #ffd11a;"></div>
+<p><strong>Geltona</strong><br>Energija</p>
+</div>
+</div>
+</section>
+
+<section>
+<h2>3 Auksinės Taisyklės</h2>
+<div class="sekcija-box" style="border-left: 4px solid #e29578;">
+<p>1. <strong>Trijų spalvų taisyklė:</strong> Derink ne daugiau kaip 3 spalvas, kad vaizdas nebūtų perkrautas.</p>
+<p>2. <strong>Aksesuarų svarba:</strong> Diržas ar auskarai gali paversti paprastą aprangą vakarine.</p>
+<p>3. <strong>Būk savimi:</strong> Mados ateina ir praeina, bet tavo asmeninis stilius yra tai, kas tave išskiria.</p>
+</div>
+</section>
+</div>
+
+<div class="footer">
+© 2026 Mados Projektas | Sukurta informatikos pamokai
+</div>
+
+</div>
+
+<script>
+function keistiPuslapi(event, puslapioId) {
+// Paslepiame visus puslapius
+let puslapiai = document.getElementsByClassName('puslapis');
+for (let p of puslapiai) {
+p.classList.remove('active');
+}
+
+// Nuimame aktyvumą nuo visų mygtukų
+let mygtukai = document.getElementsByClassName('nav-button');
+for (let m of mygtukai) {
+m.classList.remove('active');
+}
+
+// Parodome pasirinktą ir pažymime mygtuką
+document.getElementById(puslapioId).classList.add('active');
+event.currentTarget.classList.add('active');
+}
+</script>
+
+</body>
+</html>
